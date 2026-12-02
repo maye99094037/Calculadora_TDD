@@ -41,3 +41,8 @@ def tangente(angulo):
     if math.isclose(math.cos(math.radians(angulo)), 0, abs_tol=1e-10):
         raise ValueError("La tangente no está definida para este ángulo")
     return math.tan(math.radians(angulo))
+
+import math
+
+def exponencial(numero):
+    return math.exp(numero)
